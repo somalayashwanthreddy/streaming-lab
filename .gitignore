@@ -1,0 +1,14 @@
+# Terraform state can contain secrets and must never be committed
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# Service account keys and local secrets
+*.json
+!**/schemas/*.json
+.env
+
+# Python
+.venv/
+__pycache__/
